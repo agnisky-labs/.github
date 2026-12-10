@@ -1,0 +1,51 @@
+name: Request
+description: One project asks another for something it needs.
+title: '<Component or area>: <need>'
+labels: [request]
+body:
+  - type: input
+    id: from
+    attributes:
+      label: From
+      description: The project that needs it.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - A new component
+        - A change to a component
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: What is needed
+      description: What it should do, as a person using the app would see it.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: The page or feature that needs it, and what goes wrong without it.
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: Where it will be used
+      description: The screens, and how often.
+  - type: textarea
+    id: meanwhile
+    attributes:
+      label: What the app does in the meantime
+      description: Wait, or a stated temporary measure.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: An API sketch, a reference in another library, anything already decided.

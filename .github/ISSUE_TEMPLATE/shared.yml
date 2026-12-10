@@ -1,0 +1,34 @@
+name: Shared problem
+description: A problem in several projects, filed once on agni-workspace.
+title: '<Area>: <problem>'
+labels: [shared]
+body:
+  - type: markdown
+    attributes:
+      value: File this on agni-workspace only. Each project's known issues then point to it.
+  - type: input
+    id: projects
+    attributes:
+      label: Projects
+      description: Each project it shows in.
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong
+      description: What happens, with the evidence in each project.
+    validations:
+      required: true
+  - type: textarea
+    id: matters
+    attributes:
+      label: Why it matters
+      description: What it risks, and by when.
+    validations:
+      required: true
+  - type: textarea
+    id: meanwhile
+    attributes:
+      label: What each project does meanwhile
+      description: Wait, or a stated temporary measure.

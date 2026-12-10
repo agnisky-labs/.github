@@ -1,16 +1,8 @@
-<p align="center">
-  <img src="mark-default.svg" alt="" width="80" height="80">
-</p>
+# Agni Sky: organization defaults
 
-<h1 align="center">AgniSky Labs</h1>
+The files GitHub uses for every repository of the organization that has none of its own:
 
-<p align="center">Libraries and tools from <a href="https://agnisky.com">AgniSky</a>.</p>
-
-## Agni UI
-
-An Angular component library built from scratch: standalone, signals only, with nothing underneath but the CDK. Every component is
-checked in every palette, in light and dark, on a desktop and a phone.
-
-- **See it:** [ui.agnisky.com](https://ui.agnisky.com), the showcase, also as a desktop and an Android app
-  ([Downloads](https://ui.agnisky.com/downloads)).
-- **What changed:** [the changelog](https://ui.agnisky.com/changelog).
+- `profile/README.md`: the organization's profile page.
+- `.github/ISSUE_TEMPLATE/`: the issue forms, a request from one project to another and a problem shared by several, with
+  blank issues off.
+- `SECURITY.md`: how to report a vulnerability.
