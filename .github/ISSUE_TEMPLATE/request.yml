@@ -17,6 +17,7 @@ body:
       options:
         - A new component
         - A change to a component
+        - Infrastructure (a machine or a service)
         - Other
     validations:
       required: true
@@ -34,6 +35,12 @@ body:
       description: The page or feature that needs it, and what goes wrong without it.
     validations:
       required: true
+  - type: textarea
+    id: machine
+    attributes:
+      label: The machine
+      description: For infrastructure only. The YAML block from the request skill, in its fixed shape. Secrets by name, never their values.
+      render: yaml
   - type: textarea
     id: where
     attributes:
